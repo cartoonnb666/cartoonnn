@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>070唐祖雯</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi{
+            width: 900px;
+            height: 400px;
+            margin: auto;
+            display:flex;
+            justify-content:center;
+            align-items: center;
+        }
+        .yijiliebiao>li{
+            background-color: paleturquoise;
+            width: 90px;
+            height: 40px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px 50px   ;
+            border-radius: 5px;
+            float:none;
+            transition: width 300ms linear;
+        }
+        .erjihezi1{
+           position: absolute;
+           top:30px;
+           left: 860px;
+           width: 200px;
+           height: 130px;
+           background-color:pink;
+           border-radius: 5px;
+           display: none; 
+           box-shadow:5px 5px 10px plum;
+        }
+        .erjihezi2{
+           position: absolute;
+           top:155px;
+           left: 860px;
+           width: 200px;
+           height: 130px;
+           background-color:pink;
+           border-radius: 5px;
+           display: none; 
+           box-shadow:5px 5px 10px plum;
+        }
+        .erjihezi3{
+           position: absolute;
+           top:280px;
+           left: 860px;
+           width: 200px;
+           height: 130px;
+           background-color:pink;
+           border-radius: 5px;
+           display: none; 
+           box-shadow:5px 5px 10px plum;
+        }
+        .erjiliebiao1,.erjiliebiao2,.erjihezi3{
+            padding: 0px;
+        }
+        .erjiliebiao1>li{
+           display: flex;
+           justify-content: center;
+           list-style: none;
+           margin: 12px;
+        }
+        .erjiliebiao2>li{
+           display: flex;
+           justify-content: center;
+           list-style: none;
+           margin: 12px;
+        }
+        .erjiliebiao3>li{
+           display: flex;
+           justify-content: center;
+           list-style: none;
+           margin: 12px;
+        }
+        .yijiliebiao>li:hover>.erjihezi1{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi2{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi3{
+            display: block;
+        }
+        .yijiliebiao>li:hover{
+            width:150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="#">《JAY》</a>
+                <div class="erjihezi1">
+                    <ul class="erjiliebiao1">
+                        <li>《可爱女人》</li>
+                        <li>《星晴》</li>
+                        <li>《反方向的钟》</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">《范特西》</a>
+                <div class="erjihezi2">
+                    <ul class="erjiliebiao2">
+                        <li>《爱在西元前》</li>
+                        <li>《简单爱》</li>
+                        <li>《开不了口》</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">《叶惠美》</a>
+                <div class="erjihezi3">
+                    <ul class="erjiliebiao3">
+                        <li>《半岛铁盒》</li>
+                        <li>《暗号》</li>
+                        <li>《爷爷泡的茶》</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
